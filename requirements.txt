@@ -1,0 +1,7 @@
+transformers>=4.53,<5
+torch
+rank_bm25
+kiwipiepy
+gradio
+pandas
+numpy

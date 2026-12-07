@@ -1,0 +1,8 @@
+# 데이터·결과·모델 캐시는 Google Drive에 둠 (저장소에 올리지 않음)
+data/
+*.csv
+*.xlsx
+*.npy
+emb_*_ids.txt
+.ipynb_checkpoints/
+__pycache__/
